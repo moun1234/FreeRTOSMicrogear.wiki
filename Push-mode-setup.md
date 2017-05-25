@@ -1,4 +1,4 @@
-### Setup Push mode
+
   
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|   
