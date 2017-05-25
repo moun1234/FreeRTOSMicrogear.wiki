@@ -1,6 +1,6 @@
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|   
-|Set|AT+MGSA="alias"|-|Set alias name| 
+|Execute|AT+MGSA="alias"|-|Set alias name| 
   
 
 ### Parameter Description
