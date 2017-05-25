@@ -19,7 +19,7 @@
     + [[AT+MGSA|Set new alias]]  
     + [[AT+MGP|Publish]]    
     + [[AT+MGS|Subscribe]]  
-    + [[AT+MGUS|Unscribe]]    
+    + [[AT+MGUS|Unsubscribe]]    
     + [[AT+MGC|Chat to device]]  
     + [[AT+MGPM|Pull message from microgear buffer]]  
     + [[AT+MGWF|Write data to feed]]
