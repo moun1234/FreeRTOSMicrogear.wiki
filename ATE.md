@@ -1,4 +1,4 @@
-## ATE - Setup echo mode
+### Setup echo mode
   
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|   
