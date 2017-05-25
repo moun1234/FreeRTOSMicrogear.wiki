@@ -1,4 +1,4 @@
-### Setup echo mode
+
   
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|   
