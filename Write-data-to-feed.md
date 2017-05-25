@@ -11,4 +11,4 @@
 |mode|1|Write data to feed with Api key|
 |feedname|Name of feed||
 |data|String up to 1024 chars||
-|api key|String up to 1024 chars (Can leave it empty if mode is set as 0)||
+|api key|Can leave it empty if mode is set as 0||
