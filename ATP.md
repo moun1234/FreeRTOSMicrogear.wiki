@@ -1,4 +1,4 @@
-## ATP - Setup Push mode
+### Setup Push mode
   
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|   
