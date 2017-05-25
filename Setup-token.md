@@ -1,6 +1,6 @@
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|   
-|Config|AT+MGST="token","token secret"|OK|Config token parameters| 
+|Set|AT+MGST="token","token secret"|OK|Config token parameters| 
   
 
 ### Parameter Description
