@@ -2,11 +2,6 @@
   
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|   
-|Query|AT+MGCN?|OK,NOT CONNECTED|Query | 
-|Execute|AT+MGCN="ip",port|OK,Error|Connect to server with specific IP and Port|   
+|Query|AT+MGCN?|OK,NOT CONNECTED|Query status of Netpie connection | 
+|Execute|AT+MGCN|OK,NONE|Connect to Netpie|   
 
-### Parameter Description
-|Parameter name|Value|Meaning|
-|-----|:-----:|:-----:|     
-|ip|String up to 64 chars||
-|port|||
