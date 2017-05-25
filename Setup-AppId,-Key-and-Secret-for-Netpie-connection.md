@@ -1,6 +1,6 @@
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|   
-|Config|AT+MGCF="appid","key","secret","alias"|OK|Config appid,key,secret,alias| 
+|Set|AT+MGCF="appid","key","secret","alias"|OK|Config appid,key,secret,alias| 
   
 
 ### Parameter Description
