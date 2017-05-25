@@ -1,4 +1,4 @@
-## AT+CD1 - Disconnect Client 1 from server
+
   
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|   
