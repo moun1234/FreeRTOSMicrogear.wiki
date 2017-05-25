@@ -23,5 +23,3 @@
     + [[AT+MGC|Chat to device]]  
     + [[AT+MGPM|Pull message from microgear buffer]]  
     + [[AT+MGWF|Write data to feed]]
-* AT Command Test Example
-    + [[at_020|at_example_0020000903]]
