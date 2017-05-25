@@ -1,4 +1,4 @@
-### Config wifi connection
+
   
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|   
