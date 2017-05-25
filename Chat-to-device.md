@@ -7,5 +7,5 @@
 ### Parameter Description
 |Parameter name|Value|Meaning|
 |-----|:-----:|:-----:|     
-|alias|device name (up to 1024 chars)||
+|alias|Device name (up to 1024 chars)||
 |payload|String up to 1024 chars||
