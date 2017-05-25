@@ -7,4 +7,4 @@
 ### Parameter Description
 |Parameter name|Value|Meaning|
 |-----|:-----:|:-----:|     
-|size|Number of bytes to read from client1 buffer||
+|size|Number of bytes to read||
