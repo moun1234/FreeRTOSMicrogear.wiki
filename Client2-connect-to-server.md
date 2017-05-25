@@ -1,4 +1,4 @@
-## AT+CCS2 - Connect to server from client 2
+
   
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|   
