@@ -1,4 +1,4 @@
-## AT+CR1- Read payload sending from server to client 1
+
   
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|   
