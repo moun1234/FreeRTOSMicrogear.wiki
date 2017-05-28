@@ -41,7 +41,7 @@ Using command:  **_make flash_** inside firmware folder
 * Supports antenna diversity
 * Deep sleep power <10uA, Power down leakage current < 5uA
 * Integrated low power 32-bit MCU
-* SDIO 2.0, SPI, UART, [I2C](Drivers)
+* SDIO 2.0, SPI, UART, I2C
 * STBC, 1x1 MIMO, 2x1 MIMO
 * A-MPDU & A-MSDU aggregation & 0.4μs guard interval
 * Wake up and transmit packets in < 2ms
