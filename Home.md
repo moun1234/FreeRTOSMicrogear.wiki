@@ -21,8 +21,8 @@ Using command:  **_make flash_** inside firmware folder
 * CPU default is in 80MHz, max can be 160MHz
 * It's based on the RISC architecture
 * The core is a 106micro Diamond Standard core (LX3) made by [Tensilica](http://ip.cadence.com/)
-* The [[ESP8266 chip|Hardware_ESP8266 Versions]] is made by [Espressif](http://espressif.com/en/products/esp8266/)
-* [[Modules|Hardware_versions]] bearing this chip are made by various manufacturers
+* The ESP8266 chip is made by [Espressif](http://espressif.com/en/products/esp8266/)
+* Modules bearing this chip are made by various manufacturers
 
 ## What is FREERTOS
 * Real-time firmware for an embedded boards
