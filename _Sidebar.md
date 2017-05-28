@@ -9,6 +9,8 @@
     + [[AT+CCS2|Client2 connect to server]]  
     + [[AT+CD1|Client1 disconnect]]
     + [[AT+CD2|Client2 disconnect]]    
+    + [[AT+CP1|Print payload to Client1]]
+    + [[AT+CP2|Print payload to Client2]]
     + [[AT+CR1|Read payload buffer from Client1]]  
     + [[AT+CR2|Read payload buffer from Client2]]
  * [[Microgear Function AT]]  
