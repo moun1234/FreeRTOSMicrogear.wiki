@@ -5,4 +5,4 @@
 ### Parameter Description
 |Parameter name|Value|Meaning|
 |-----|:-----:|:-----:|     
-|payload|Number of bytes to read||
+|payload|String up to 1024 chars||
